@@ -149,7 +149,7 @@ def build_csv(data, keyword):
 
     #Use pandas to build and save CSV
     df = pd.DataFrame(data)
-    filename = f"{keyword}_channel_revenue.csv"
+    filename = os.path.join('channels', f"{keyword}_channel_revenue.csv")
     df = df[[
         "channel_name",
         "channel_id",
